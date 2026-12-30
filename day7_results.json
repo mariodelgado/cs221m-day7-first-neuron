@@ -1,0 +1,687 @@
+{
+ "ranking": [
+  {
+   "neuron": "L0.908",
+   "layer": 0,
+   "index": 908,
+   "score": 3.368,
+   "pos_mean_max": 3.35,
+   "neg_mean_max": -0.018
+  },
+  {
+   "neuron": "L6.1912",
+   "layer": 6,
+   "index": 1912,
+   "score": 3.065,
+   "pos_mean_max": 3.051,
+   "neg_mean_max": -0.014
+  },
+  {
+   "neuron": "L0.763",
+   "layer": 0,
+   "index": 763,
+   "score": 3.021,
+   "pos_mean_max": 2.99,
+   "neg_mean_max": -0.031
+  },
+  {
+   "neuron": "L1.1356",
+   "layer": 1,
+   "index": 1356,
+   "score": 3.021,
+   "pos_mean_max": 2.971,
+   "neg_mean_max": -0.05
+  },
+  {
+   "neuron": "L9.1093",
+   "layer": 9,
+   "index": 1093,
+   "score": 2.559,
+   "pos_mean_max": 2.613,
+   "neg_mean_max": 0.054
+  },
+  {
+   "neuron": "L1.2849",
+   "layer": 1,
+   "index": 2849,
+   "score": 2.211,
+   "pos_mean_max": 2.201,
+   "neg_mean_max": -0.01
+  },
+  {
+   "neuron": "L0.1548",
+   "layer": 0,
+   "index": 1548,
+   "score": 1.978,
+   "pos_mean_max": 1.962,
+   "neg_mean_max": -0.016
+  },
+  {
+   "neuron": "L7.553",
+   "layer": 7,
+   "index": 553,
+   "score": 1.945,
+   "pos_mean_max": 2.164,
+   "neg_mean_max": 0.219
+  },
+  {
+   "neuron": "L10.2010",
+   "layer": 10,
+   "index": 2010,
+   "score": 1.925,
+   "pos_mean_max": 3.821,
+   "neg_mean_max": 1.896
+  },
+  {
+   "neuron": "L8.2770",
+   "layer": 8,
+   "index": 2770,
+   "score": 1.889,
+   "pos_mean_max": 3.525,
+   "neg_mean_max": 1.636
+  }
+ ],
+ "corpus_tokens": 38400,
+ "L0.908_corpus": {
+  "digit, leading space": {
+   "n": 505,
+   "mean": 2.782,
+   "frac_above_1": 1.0
+  },
+  "digit, no leading space": {
+   "n": 548,
+   "mean": 3.729,
+   "frac_above_1": 1.0
+  },
+  "lone space": {
+   "n": 574,
+   "mean": -0.138,
+   "frac_above_1": 0.0
+  },
+  "not a digit": {
+   "n": 36773,
+   "mean": -0.103,
+   "frac_above_1": 0.0
+  },
+  "fires_above_1": 1053,
+  "precision_digit": 1.0,
+  "recall_digit": 1.0,
+  "number_words": {
+   "n": 167,
+   "mean": -0.113,
+   "max": 0.065
+  },
+  "top_contexts": [
+   {
+    "act": 4.87,
+    "before": " M.D.\\n199",
+    "token": "17",
+    "after": "32."
+   },
+   {
+    "act": 4.85,
+    "before": " = (0 0; 11",
+    "token": "12",
+    "after": " 834"
+   },
+   {
+    "act": 4.84,
+    "before": "False\\nDoes 108 divide 17",
+    "token": "20",
+    "after": "51?"
+   },
+   {
+    "act": 4.81,
+    "before": " takes place Feb. 9-",
+    "token": "16",
+    "after": " on the"
+   },
+   {
+    "act": 4.81,
+    "before": " to take place June 12-",
+    "token": "14",
+    "after": ", 2014"
+   },
+   {
+    "act": 4.8,
+    "before": " structures of H-ras p",
+    "token": "21",
+    "after": " mutants:"
+   },
+   {
+    "act": 4.78,
+    "before": "rm.27594 3042",
+    "token": "14",
+    "after": "48\\n"
+   },
+   {
+    "act": 4.78,
+    "before": "D- (strain CM",
+    "token": "17",
+    "after": ") and"
+   },
+   {
+    "act": 4.77,
+    "before": "Is 18 a factor of 8",
+    "token": "14",
+    "after": "7788"
+   },
+   {
+    "act": 4.76,
+    "before": " 25.7 +/- 3.",
+    "token": "9",
+    "after": " years)"
+   },
+   {
+    "act": 4.75,
+    "before": " p.m. EST (",
+    "token": "20",
+    "after": "24 GMT"
+   },
+   {
+    "act": 4.75,
+    "before": " the Sacramento Kings\ufffd\ufffd (",
+    "token": "16",
+    "after": "-22"
+   }
+  ]
+ },
+ "L0.763_corpus": {
+  "digit, leading space": {
+   "n": 505,
+   "mean": 2.207,
+   "frac_above_1": 0.8
+  },
+  "digit, no leading space": {
+   "n": 548,
+   "mean": -0.133,
+   "frac_above_1": 0.0
+  },
+  "lone space": {
+   "n": 574,
+   "mean": 0.638,
+   "frac_above_1": 0.0662
+  },
+  "not a digit": {
+   "n": 36773,
+   "mean": -0.11,
+   "frac_above_1": 0.0005
+  },
+  "fires_above_1": 461,
+  "precision_digit": 0.8764,
+  "recall_digit": 0.3837,
+  "number_words": {
+   "n": 167,
+   "mean": -0.06,
+   "max": 0.635
+  },
+  "top_contexts": [
+   {
+    "act": 3.46,
+    "before": " N.E.2d",
+    "token": " 5",
+    "after": "90\\n"
+   },
+   {
+    "act": 3.38,
+    "before": ", Rosamond, CA",
+    "token": " 9",
+    "after": "3560"
+   },
+   {
+    "act": 3.37,
+    "before": "\\n798 So.2d",
+    "token": " 6",
+    "after": "46 ("
+   },
+   {
+    "act": 3.35,
+    "before": " the European Research Council Advanced Grant",
+    "token": " 6",
+    "after": "70629"
+   },
+   {
+    "act": 3.32,
+    "before": " Cal.App.3d",
+    "token": " 4",
+    "after": "39 ("
+   },
+   {
+    "act": 3.3,
+    "before": "2551--2565.",
+    "token": " 10",
+    "after": ".100"
+   },
+   {
+    "act": 3.3,
+    "before": " common factor of 29154 and",
+    "token": " 6",
+    "after": "78."
+   },
+   {
+    "act": 3.3,
+    "before": "/mrm.27594",
+    "token": " 30",
+    "after": "4214"
+   },
+   {
+    "act": 3.28,
+    "before": "\u201348). Listed at",
+    "token": " 6",
+    "after": "'3"
+   },
+   {
+    "act": 3.28,
+    "before": "HONG KONG \u2014 July",
+    "token": " 4",
+    "after": "th may"
+   },
+   {
+    "act": 3.26,
+    "before": "Is 105105 a multiple of",
+    "token": " 11",
+    "after": "?\\n"
+   },
+   {
+    "act": 3.23,
+    "before": " factor of 117741 and",
+    "token": " 39",
+    "after": "?\\n"
+   }
+  ]
+ },
+ "controls_prompts": [
+  {
+   "label": "digit at start, no leading space",
+   "prompt": "12 apples are in the basket.",
+   "tokens": [
+    [
+     "12",
+     3.95,
+     -0.07
+    ],
+    [
+     " apples",
+     -0.09,
+     -0.16
+    ],
+    [
+     " are",
+     -0.08,
+     -0.07
+    ],
+    [
+     " in",
+     -0.1,
+     -0.1
+    ],
+    [
+     " the",
+     -0.04,
+     -0.11
+    ],
+    [
+     " basket",
+     -0.08,
+     -0.14
+    ],
+    [
+     ".",
+     -0.15,
+     -0.08
+    ]
+   ]
+  },
+  {
+   "label": "digit in the middle, leading space",
+   "prompt": "There are 12 apples in the basket.",
+   "tokens": [
+    [
+     "There",
+     -0.05,
+     -0.02
+    ],
+    [
+     " are",
+     -0.07,
+     -0.07
+    ],
+    [
+     " 12",
+     3.08,
+     2.69
+    ],
+    [
+     " apples",
+     -0.09,
+     -0.16
+    ],
+    [
+     " in",
+     -0.12,
+     -0.1
+    ],
+    [
+     " the",
+     -0.05,
+     -0.12
+    ],
+    [
+     " basket",
+     -0.07,
+     -0.14
+    ],
+    [
+     ".",
+     -0.16,
+     -0.08
+    ]
+   ]
+  },
+  {
+   "label": "number word",
+   "prompt": "There are twelve apples in the basket.",
+   "tokens": [
+    [
+     "There",
+     -0.05,
+     -0.02
+    ],
+    [
+     " are",
+     -0.07,
+     -0.07
+    ],
+    [
+     " twelve",
+     -0.15,
+     0.12
+    ],
+    [
+     " apples",
+     -0.08,
+     -0.16
+    ],
+    [
+     " in",
+     -0.11,
+     -0.09
+    ],
+    [
+     " the",
+     -0.05,
+     -0.11
+    ],
+    [
+     " basket",
+     -0.08,
+     -0.14
+    ],
+    [
+     ".",
+     -0.16,
+     -0.07
+    ]
+   ]
+  },
+  {
+   "label": "year",
+   "prompt": "The company was founded in 1987.",
+   "tokens": [
+    [
+     "The",
+     -0.07,
+     -0.04
+    ],
+    [
+     " company",
+     -0.06,
+     -0.03
+    ],
+    [
+     " was",
+     -0.07,
+     -0.1
+    ],
+    [
+     " founded",
+     -0.05,
+     -0.13
+    ],
+    [
+     " in",
+     -0.1,
+     -0.1
+    ],
+    [
+     " 1987",
+     1.57,
+     0.19
+    ],
+    [
+     ".",
+     -0.15,
+     -0.08
+    ]
+   ]
+  },
+  {
+   "label": "address",
+   "prompt": "The office is at 350 Fifth Avenue.",
+   "tokens": [
+    [
+     "The",
+     -0.07,
+     -0.04
+    ],
+    [
+     " office",
+     -0.09,
+     -0.1
+    ],
+    [
+     " is",
+     -0.05,
+     -0.08
+    ],
+    [
+     " at",
+     -0.17,
+     -0.16
+    ],
+    [
+     " 350",
+     2.38,
+     2.09
+    ],
+    [
+     " Fifth",
+     -0.15,
+     -0.02
+    ],
+    [
+     " Avenue",
+     -0.08,
+     -0.17
+    ],
+    [
+     ".",
+     -0.17,
+     -0.09
+    ]
+   ]
+  },
+  {
+   "label": "code",
+   "prompt": "for i in range(10): print(i)",
+   "tokens": [
+    [
+     "for",
+     -0.07,
+     -0.02
+    ],
+    [
+     " i",
+     -0.11,
+     -0.13
+    ],
+    [
+     " in",
+     -0.12,
+     -0.1
+    ],
+    [
+     " range",
+     -0.11,
+     -0.11
+    ],
+    [
+     "(",
+     -0.16,
+     -0.11
+    ],
+    [
+     "10",
+     4.53,
+     -0.12
+    ],
+    [
+     "):",
+     -0.04,
+     -0.03
+    ],
+    [
+     " print",
+     -0.1,
+     -0.15
+    ],
+    [
+     "(",
+     -0.17,
+     -0.09
+    ],
+    [
+     "i",
+     -0.13,
+     -0.17
+    ],
+    [
+     ")",
+     -0.15,
+     -0.04
+    ]
+   ]
+  }
+ ],
+ "ablation_target": {
+  "kl_next_digit": 0.01489,
+  "kl_next_other": 0.00084,
+  "dlogp_next_digit": 0.0035,
+  "top1_unchanged": 0.99066,
+  "n_next_digit": 450
+ },
+ "ablation_random": {
+  "kl_next_digit": 0.00058,
+  "kl_next_other": 0.00263,
+  "dlogp_next_digit": -4e-05,
+  "kl_next_digit_max": 0.01048
+ },
+ "ablation_random_neurons": [
+  2732,
+  2294,
+  1875,
+  2745,
+  3071,
+  1234,
+  2161,
+  325,
+  2593,
+  2634,
+  1723,
+  2442,
+  1368,
+  1103,
+  66,
+  1688,
+  360,
+  1175,
+  2366,
+  1112
+ ],
+ "direct_logit": {
+  "top20": [
+   "\u2033",
+   " kHz",
+   "66",
+   "245",
+   "41",
+   "39",
+   "37",
+   "65",
+   "249",
+   "015",
+   "307",
+   "69",
+   "67",
+   "017",
+   "336",
+   "35",
+   "268",
+   "125",
+   "309",
+   "34"
+  ],
+  "digit_frac_top10": 0.8,
+  "digit_frac_top50": 0.92,
+  "digit_frac_top100": 0.94,
+  "mean_digit_logit": 0.923,
+  "mean_all_logit": -0.0,
+  "n_digit_tokens": 1692,
+  "vocab": 50257
+ },
+ "steering": {
+  "base": 0.0031,
+  "clamp 3.5": 0.0036,
+  "clamp 7.0": 0.0257,
+  "random neuron clamp 7.0": 0.0029,
+  "random_neuron": 2732
+ },
+ "spacing": {
+  "base | counting": {
+   "spaced": 0.815,
+   "unspaced": 0.002,
+   "either": 0.818,
+   "n": 11
+  },
+  "base | word sequences": {
+   "spaced": 0.854,
+   "unspaced": 0.007,
+   "either": 0.861,
+   "n": 6
+  },
+  "ablate L0.763 | counting": {
+   "spaced": 0.432,
+   "unspaced": 0.406,
+   "either": 0.838,
+   "n": 11
+  },
+  "ablate L0.763 | word sequences": {
+   "spaced": 0.853,
+   "unspaced": 0.007,
+   "either": 0.861,
+   "n": 6
+  },
+  "ablate L0.908 | counting": {
+   "spaced": 0.855,
+   "unspaced": 0.004,
+   "either": 0.859,
+   "n": 11
+  },
+  "ablate L0.908 | word sequences": {
+   "spaced": 0.854,
+   "unspaced": 0.007,
+   "either": 0.861,
+   "n": 6
+  }
+ }
+}

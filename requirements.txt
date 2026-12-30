@@ -1,0 +1,8 @@
+# GPT-2 small via TransformerLens 3.x. The lab runs on CPU.
+transformer_lens==3.9.0
+transformers==5.23.0
+datasets==5.2.0
+torch>=2.6
+matplotlib
+numpy
+pillow
